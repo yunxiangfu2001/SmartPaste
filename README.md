@@ -18,6 +18,8 @@
 
 ---
 
+## This repo is forked from https://github.com/Linwei-Chen/SmartPaste to extend it from windows to mac. Please check the original repo, which should support windows soon~
+
 ## What is SmartPaste?
 
 **SmartPaste is a native macOS clipboard history and productivity tool built for people who live in their clipboard.** It lives quietly in your menu bar, remembers what you copy, lets you find anything in milliseconds, and turns raw clipboard text into exactly what you need — without accounts, subscriptions, telemetry, network access, or bloat.
